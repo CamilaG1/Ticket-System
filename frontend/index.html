@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Tickets</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div id="file-warning" class="file-warning" style="display: none;">
+    Esta página se abrió desde el disco. Para que todo funcione, ejecutá <code>python api_server.py</code> y abrí <a href="http://127.0.0.1:5000">http://127.0.0.1:5000</a> en el navegador.
+  </div>
+  <div class="layout">
+    <header class="header">
+      <h1>Sistema de Tickets</h1>
+      <p class="subtitle">Crear, listar y gestionar incidencias</p>
+    </header>
+
+    <main class="main">
+      <section class="panel create-panel">
+        <h2>Nuevo ticket</h2>
+        <form id="form-ticket" class="form">
+          <label>
+            <span>Título</span>
+            <input type="text" name="title" required placeholder="Resumen del problema">
+          </label>
+          <label>
+            <span>Solicitante</span>
+            <input type="text" name="requester" required placeholder="Tu nombre">
+          </label>
+          <label>
+            <span>Descripción</span>
+            <textarea name="description" rows="3" placeholder="Detalles opcionales"></textarea>
+          </label>
+          <button type="submit" class="btn btn-primary">Crear ticket</button>
+        </form>
+        <p id="create-message" class="message" aria-live="polite"></p>
+      </section>
+
+      <section class="panel list-panel">
+        <div class="list-header">
+          <h2>Tickets</h2>
+          <div class="filters">
+            <label>
+              <span class="visually-hidden">Filtrar por estado</span>
+              <select id="filter-status">
+                <option value="">Todos</option>
+                <option value="OPEN">Abierto</option>
+                <option value="IN_PROGRESS">En progreso</option>
+                <option value="RESOLVED">Resuelto</option>
+                <option value="CLOSED">Cerrado</option>
+              </select>
+            </label>
+            <button type="button" id="btn-refresh" class="btn btn-ghost">Actualizar</button>
+          </div>
+        </div>
+        <div id="ticket-list" class="ticket-list"></div>
+        <p id="list-message" class="message" aria-live="polite"></p>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

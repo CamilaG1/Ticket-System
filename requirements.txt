@@ -1,0 +1,8 @@
+# Sistema de tickets - dependencias
+# Python 3.10+ (typing con | para union types)
+
+# API y frontend
+flask>=3.0.0
+
+# Tests
+pytest>=7.0.0
