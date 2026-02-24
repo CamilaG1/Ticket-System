@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Ticket-System
 Ticket system in Python with CLI and web UI. Backend: Flask REST API. Frontend: vanilla JS. Storage: JSON file. Create, list, filter by status, update and close tickets.
 =======
@@ -95,4 +94,4 @@ pytest tests/ -v
 - **Logging**: en `store` para avisos de carga; en la API para errores de disco.
 - **Fechas**: `datetime.now(timezone.utc)` (recomendado en Python 3.12+).
 - **Serialización**: `to_dict` / `from_dict` en el modelo.
->>>>>>> 6779db3 (Initial commit)
+
