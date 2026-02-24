@@ -63,7 +63,7 @@ pip install -r requirements.txt
 python api_server.py
 ```
 
-Abre **http://127.0.0.1:5000** en el navegador. Podrás crear tickets, filtrar por estado y cambiar estado o cerrar desde la misma pantalla. Los datos se guardan en el mismo archivo que la CLI (por defecto `tickets.json` en la raíz).
+Podes crear tickets, filtrar por estado y cambiar estado o cerrar desde la misma pantalla. Los datos se guardan en el mismo archivo que la CLI (por defecto `tickets.json` en la raíz).
 
 #### Variables de entorno (opcionales)
 
